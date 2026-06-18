@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-maroon: #8B2D3A;
+  --color-maroon-light: #A33B49;
+  --color-maroon-dark: #6B1F29;
+  --color-gold: #D4AF37;
+  --color-gold-light: #E5C05B;
+  --color-gold-dark: #B8962F;
+  --color-peach: #FDF2F2;
+  --color-peach-dark: #F8E1E1;
+  
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-montserrat);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
