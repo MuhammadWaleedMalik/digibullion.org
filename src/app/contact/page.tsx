@@ -39,7 +39,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-800 mb-2">Phone Number</h3>
-                    <p className="text-gray-600">+91 806 228 1387</p>
+                    <p className="text-gray-600">12345678</p>
                   </div>
                 </div>
 
@@ -49,7 +49,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-800 mb-2">Email Address</h3>
-                    <p className="text-gray-600">support@digibullion.com</p>
+                    <p className="text-gray-600">digibullion@info.com</p>
                   </div>
                 </div>
 

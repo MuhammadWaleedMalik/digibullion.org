@@ -12,7 +12,9 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "DigiBullion: Buy, Sell, Gift & SIP in Gold at Lowest Market Price",
+  icons: {"icon":"/digibullion.ico"},
+
+  title: "digibullion",
   description: "DigiBullion is India's most trusted digital platform for gold and silver where you can buy, sell and store online at live market rates.",
 };
 

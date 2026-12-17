@@ -6,8 +6,8 @@ import { FaFacebookF, FaInstagram, FaTwitter, FaLinkedinIn, FaYoutube, FaWhatsap
 
 const Footer = () => {
   const [contactInfo, setContactInfo] = useState({
-    email: "support@digibullion.com",
-    phone: "+91 806 228 1387",
+    email: "digibullion@info.com",
+    phone: "12345678",
     address: "Amrapali House, opp.Monte Cresto, Nr. Taj Hotel, Sindhu Bhavan Road, Bopal Ahmedabad - 380058 Gujarat.",
   });
 
@@ -19,8 +19,8 @@ const Footer = () => {
           const data = await res.json();
           if (data.config) {
             setContactInfo({
-              email: data.config.email || "support@digibullion.com",
-              phone: data.config.phone || "+91 806 228 1387",
+              email: data.config.email || "digibullion@info.com",
+              phone: data.config.phone || "12345678",
               address: data.config.address || "Amrapali House, opp.Monte Cresto, Nr. Taj Hotel, Sindhu Bhavan Road, Bopal Ahmedabad - 380058 Gujarat.",
             });
           }
