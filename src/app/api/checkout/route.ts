@@ -21,13 +21,10 @@ export async function POST(req: Request) {
 
     await connectDB();
     const body = await req.json();
-    const { packageName, cardName, cardNumber, expiryDate, cvc } = body;
+    const { packageName } = body;
 
-    if (!packageName || !cardName || !cardNumber || !expiryDate || !cvc) {
-      return NextResponse.json(
-        { error: "Please fill in all card details and select a package" },
-        { status: 400 }
-      );
+    if (typeof packageName !== "string" || !packageName) {
+      return NextResponse.json({ error: "Choose a valid package" }, { status: 400 });
     }
 
     const validPackages = ["basic", "standard", "premium"];
@@ -35,10 +32,6 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Invalid package selected" }, { status: 400 });
     }
 
-    // Determine amount
-    let amount = 19;
-    if (packageName === "standard") amount = 49;
-    if (packageName === "premium") amount = 99;
 
     // Fetch user
     const user = await User.findById(decoded.userId);
@@ -51,11 +44,7 @@ export async function POST(req: Request) {
       userId: user._id,
       userEmail: user.email,
       packageName,
-      cardName,
-      cardNumber, // Mock/Testing - store as is
-      expiryDate,
-      cvc,
-      amount,
+      amount: 0
     });
 
     // Update user's package status
