@@ -49,7 +49,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-800 mb-2">Email Address</h3>
-                    <p className="text-gray-600">digibullion@info.com</p>
+                    <p className="text-gray-600">contact@digibullion.invalid</p>
                   </div>
                 </div>
 
