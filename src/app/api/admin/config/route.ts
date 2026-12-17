@@ -20,8 +20,8 @@ export async function GET() {
     if (!config) {
       config = await SiteConfig.create({
         key: "main_contact",
-        email: "info@digibullion.com",
-        phone: "+1 (555) 019-2834",
+        email: "contact@digibullion.invalid",
+        phone: "12345678",
         address: "123 Financial District, New York, NY",
       });
     }
