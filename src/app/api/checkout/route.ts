@@ -27,8 +27,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Choose a valid package" }, { status: 400 });
     }
 
-    const validPackages = ["basic", "standard", "premium"];
-    if (!validPackages.includes(packageName)) {
+    if (packageName !== "basic" && packageName !== "standard" && packageName !== "premium") {
       return NextResponse.json({ error: "Invalid package selected" }, { status: 400 });
     }
 
